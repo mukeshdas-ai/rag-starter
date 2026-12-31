@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "type": "answerable",
+    "question": "What are the pillars of the AWS Well-Architected Framework?",
+    "pages": [
+      1123,
+      15,
+      578,
+      1
+    ],
+    "retrieval_hit": false,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.2
+  },
+  {
+    "id": 2,
+    "type": "answerable",
+    "question": "What is the shared responsibility model?",
+    "pages": [
+      581,
+      391,
+      391,
+      392
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 3,
+    "type": "answerable",
+    "question": "What does the security pillar say about least privilege?",
+    "pages": [
+      83,
+      79,
+      84,
+      510
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 4,
+    "type": "answerable",
+    "question": "What are RTO and RPO?",
+    "pages": [
+      812,
+      590,
+      733,
+      25
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 5,
+    "type": "answerable",
+    "question": "What is the AWS Well-Architected Tool used for?",
+    "pages": [
+      10,
+      12,
+      1,
+      13
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 6,
+    "type": "answerable",
+    "question": "What is a lens in AWS Well-Architected?",
+    "pages": [
+      10,
+      12,
+      1,
+      565
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 7,
+    "type": "answerable",
+    "question": "How does the framework recommend protecting data at rest and in transit?",
+    "pages": [
+      510,
+      524,
+      390,
+      523
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 8,
+    "type": "answerable",
+    "question": "What does the sustainability pillar focus on?",
+    "pages": [
+      1077,
+      1080,
+      1067,
+      1074
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 9,
+    "type": "answerable",
+    "question": "What does the cost optimization pillar focus on?",
+    "pages": [
+      1036,
+      965,
+      577,
+      938
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 10,
+    "type": "answerable",
+    "question": "What does the performance efficiency pillar focus on?",
+    "pages": [
+      258,
+      257,
+      577,
+      1123
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 11,
+    "type": "answerable",
+    "question": "What are best practices for operational excellence?",
+    "pages": [
+      257,
+      258,
+      16,
+      1123
+    ],
+    "retrieval_hit": false,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 12,
+    "type": "answerable",
+    "question": "How should I design for failure and recovery?",
+    "pages": [
+      762,
+      816,
+      771,
+      778
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 13,
+    "type": "answerable",
+    "question": "What is infrastructure as code and why use it?",
+    "pages": [
+      11,
+      263,
+      264,
+      725
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 14,
+    "type": "answerable",
+    "question": "How should workloads handle changes in demand?",
+    "pages": [
+      709,
+      1039,
+      1041,
+      837
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 15,
+    "type": "answerable",
+    "question": "What is a high risk issue in a Well-Architected review?",
+    "pages": [
+      17,
+      320,
+      552,
+      18
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 16,
+    "type": "answerable",
+    "question": "How should cost efficiency be balanced against business value?",
+    "pages": [
+      997,
+      938,
+      965,
+      998
+    ],
+    "retrieval_hit": true,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 17,
+    "type": "out_of_scope",
+    "question": "Who won the 2022 FIFA World Cup?",
+    "pages": [
+      581,
+      491,
+      371,
+      461
+    ],
+    "retrieval_hit": null,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 18,
+    "type": "out_of_scope",
+    "question": "What is the capital of France?",
+    "pages": [
+      432,
+      83,
+      69,
+      21
+    ],
+    "retrieval_hit": null,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 19,
+    "type": "out_of_scope",
+    "question": "How do I bake sourdough bread?",
+    "pages": [
+      713,
+      328,
+      719,
+      325
+    ],
+    "retrieval_hit": null,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  },
+  {
+    "id": 20,
+    "type": "out_of_scope",
+    "question": "What is the current price of Amazon stock?",
+    "pages": [
+      1130,
+      1011,
+      1026,
+      1129
+    ],
+    "retrieval_hit": null,
+    "answer_ok": null,
+    "answer": null,
+    "seconds": 0.1
+  }
+]

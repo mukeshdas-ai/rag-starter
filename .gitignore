@@ -13,3 +13,7 @@ wheels/
 # Local data
 chroma_db/
 docs/*.pdf
+eval_run.log
+eval_*.log
+eval_*.log
+eval_*.log

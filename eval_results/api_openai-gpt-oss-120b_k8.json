@@ -1,0 +1,382 @@
+[
+  {
+    "id": 1,
+    "type": "answerable",
+    "question": "What are the pillars of the AWS Well-Architected Framework?",
+    "pages": [
+      1123,
+      15,
+      578,
+      1,
+      10,
+      10,
+      1131,
+      1124
+    ],
+    "retrieval_hit": false,
+    "answer_ok": true,
+    "answer": "The AWS Well\u2011Architected Framework is organized around six pillars:\n\n* **Operational excellence** \u2013 supporting development and workload operations and continuously improving processes\u30102\u3011  \n* **Security** \u2013 protecting data, systems and assets with cloud\u2011native controls\u30102\u3011\u30108\u3011  \n* **Reliability** \u2013 ensuring a workload performs its intended function correctly and consistently\u30102\u3011\u30108\u3011  \n* **Performance efficiency** \u2013 using data\u2011driven decisions to select the right resources and configurations\u30108\u3011  \n* **Cost optimization** \u2013 managing spend and making cost\u2011effective choices\u30101\u3011  \n* **Sustainability** \u2013 designing workloads to reduce environmental impact\u30101\u3011\n\nThese six pillars together provide the foundation for evaluating and improving cloud architectures.",
+    "seconds": 4.8
+  },
+  {
+    "id": 2,
+    "type": "answerable",
+    "question": "What is the shared responsibility model?",
+    "pages": [
+      581,
+      391,
+      391,
+      392,
+      27,
+      392,
+      1012,
+      1024
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "The shared responsibility model is the division of security and operational duties between AWS and the customer.\u202fAWS is responsible for \u201cSecurity\u202fof\u202fthe Cloud\u201d \u2013 protecting and operating the underlying infrastructure (hardware, software, networking, facilities, host operating system, virtualization layer, and physical security).\u202fThe customer is responsible for \u201cSecurity\u202fin\u202fthe Cloud\u201d \u2013 managing and securing the guest operating system, application software, and the configuration of the AWS\u2011provided resources they use.\u202fWhich specific responsibilities the customer assumes depends on the AWS services they select and how those services are integrated into their environment\u30103\u3011.\u202fThis model is described as a shared responsibility that helps relieve the customer\u2019s operational burden while giving them control over the parts of the stack they use\u30105\u3011.",
+    "seconds": 12.9
+  },
+  {
+    "id": 3,
+    "type": "answerable",
+    "question": "What does the security pillar say about least privilege?",
+    "pages": [
+      83,
+      79,
+      84,
+      510,
+      73,
+      81,
+      79,
+      438
+    ],
+    "retrieval_hit": true,
+    "answer_ok": false,
+    "answer": "The security pillar requires that you **grant only the minimum permissions needed** for each identity or workload.\u202fIt calls for using groups and attribute\u2011based permissions rather than individual user rights, limiting access to the specific actions, resources, and conditions required for a job function, and revoking any temporary access as soon as the task is finished.\u202fIt also recommends using separate AWS accounts to isolate environments and employing a centralized identity provider to enforce these controls\u202f[6][7][8].",
+    "seconds": 14.3
+  },
+  {
+    "id": 4,
+    "type": "answerable",
+    "question": "What are RTO and RPO?",
+    "pages": [
+      812,
+      590,
+      733,
+      25,
+      809,
+      591,
+      721,
+      808
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "Recovery Time Objective (RTO) is the maximum acceptable delay between the interruption of a service and its restoration \u2013 the longest window that a service may be unavailable.\u202fRecovery Point Objective (RPO) is the maximum acceptable amount of time since the last data\u2011recovery point \u2013 the greatest amount of data loss that can be tolerated.\u202fBoth objectives are defined by the organization to set limits on downtime and data loss after a disaster event\u202f[2][4].",
+    "seconds": 12.5
+  },
+  {
+    "id": 5,
+    "type": "answerable",
+    "question": "What is the AWS Well-Architected Tool used for?",
+    "pages": [
+      10,
+      12,
+      1,
+      13,
+      12,
+      565,
+      10,
+      1123
+    ],
+    "retrieval_hit": true,
+    "answer_ok": false,
+    "answer": "The AWS Well\u2011Architected Tool is a service that lets you manually review your workloads against the Well\u2011Architected Framework\u2019s best\u2011practice guidelines.\u202f[1]",
+    "seconds": 14.5
+  },
+  {
+    "id": 6,
+    "type": "answerable",
+    "question": "What is a lens in AWS Well-Architected?",
+    "pages": [
+      10,
+      12,
+      1,
+      565,
+      13,
+      305,
+      1125,
+      310
+    ],
+    "retrieval_hit": true,
+    "answer_ok": false,
+    "answer": "I don't know based on the documents.",
+    "seconds": 9.7
+  },
+  {
+    "id": 7,
+    "type": "answerable",
+    "question": "How does the framework recommend protecting data at rest and in transit?",
+    "pages": [
+      510,
+      524,
+      390,
+      523,
+      523,
+      502,
+      510,
+      498
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "The framework calls for a two\u2011layered set of controls:\n\n**Data at rest**  \n* Encrypt every storage medium by default so the data is unreadable even if the underlying storage is exposed.\u202f[7]  \n* Manage the encryption keys through their full lifecycle \u2013 generation, secure storage, least\u2011privilege access, automated rotation, monitoring and auditing \u2013 and tie keys to the data\u2011classification levels.\u202f[1][7]  \n* Complement encryption with other techniques such as tokenization or data\u2011masking when appropriate, and automate the enforcement of encryption and access\u2011control policies.\u202f[1]  \n\n**Data in transit**  \n* Implement secure key and certificate management that automates provisioning, renewal and revocation so private keys are never handled manually.\u202f[2]  \n* Enforce encryption on all traffic that crosses a boundary (using current protocol versions and strong cipher suites) and also encrypt internal service\u2011to\u2011service traffic proportional to data sensitivity.\u202f[2]  \n* Authenticate each communicating party before data is exchanged, using trusted certificates, so that identity\u2011based authorization and monitoring can be applied.\u202f[2][5]  \n\nTogether, these practices\u2014default\u2011on encryption with robust key management for data at rest, and automated certificate management plus enforced encryption and mutual authentication for data in transit\u2014provide the recommended protection for both states of data.",
+    "seconds": 20.4
+  },
+  {
+    "id": 8,
+    "type": "answerable",
+    "question": "What does the sustainability pillar focus on?",
+    "pages": [
+      1077,
+      1080,
+      1067,
+      1074,
+      1071,
+      1078,
+      1073,
+      1073
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "The sustainability pillar is centered on **measuring, monitoring and accounting for the sustainability impact of your workloads** \u2013 tracking resource\u2011usage efficiency and carbon\u2011emissions data, combining them in dashboards, and using that visibility to drive data\u2011based decisions and improvements\u202f[7]. It emphasizes establishing metrics, baselines and targets so teams can see how operational choices affect environmental outcomes\u202f[3].",
+    "seconds": 15.9
+  },
+  {
+    "id": 9,
+    "type": "answerable",
+    "question": "What does the cost optimization pillar focus on?",
+    "pages": [
+      1036,
+      965,
+      577,
+      938,
+      998,
+      937,
+      1125,
+      31
+    ],
+    "retrieval_hit": true,
+    "answer_ok": false,
+    "answer": "The cost\u2011optimization pillar is centered on continuously refining a workload so that it delivers the required business outcomes at the lowest appropriate price while still meeting performance, reliability, security and sustainability requirements.\u202fIt emphasizes a continual, data\u2011driven process that balances cost against the value the workload provides, manages demand and supply, and automates optimization to keep the cost\u2011to\u2011value ratio optimal over time\u30106\u3011.",
+    "seconds": 13.8
+  },
+  {
+    "id": 10,
+    "type": "answerable",
+    "question": "What does the performance efficiency pillar focus on?",
+    "pages": [
+      258,
+      257,
+      577,
+      1123,
+      836,
+      830,
+      257,
+      845
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "The performance\u2011efficiency pillar is about using computing resources efficiently to meet the workload\u2019s requirements and maintaining that efficiency as demand changes and technologies evolve\u30102\u3011.",
+    "seconds": 12.7
+  },
+  {
+    "id": 11,
+    "type": "answerable",
+    "question": "What are best practices for operational excellence?",
+    "pages": [
+      257,
+      258,
+      16,
+      1123,
+      257,
+      258,
+      289,
+      260
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "Best practices for operational excellence include\u202f:\n\n* **Organizing teams around business outcomes** \u2013 align work with shared goals and treat operations as code (infrastructure, configuration, procedures, and responses defined as versioned, testable code) so that work is consistent and repeatable rather than manual\u202f[6].\n\n* **Preparing workloads and teams for production** \u2013 adopt change\u2011flow processes with quality gates, mitigate deployment risks, and establish workload supportability\u202f[2].\n\n* **Operating workloads to deliver business value** \u2013 observe the system from multiple perspectives, derive essential insights, and create an effective event\u2011response process\u202f[2]; use managed services where possible and build operational procedures around them\u202f[8].\n\n* **Evolving workloads as needs change** \u2013 automate integration, deployment, and delivery to increase the flow of beneficial changes, and continuously improve based on business and operational metrics\u202f[6].\n\n* **Balancing operational investment** \u2013 understand the trade\u2011offs of telemetry, automation, quality gates, and runbooks, investing enough to deliver a reliable customer experience without over\u2011investing\u202f[8].\n\nThese practices are the individual best practices that make up the seven capabilities of the Operational Excellence pillar\u202f[5][6][2][8].",
+    "seconds": 13.2
+  },
+  {
+    "id": 12,
+    "type": "answerable",
+    "question": "How should I design for failure and recovery?",
+    "pages": [
+      762,
+      816,
+      771,
+      778,
+      817,
+      803,
+      819,
+      703
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "Design your workload so that it can continue operating when a component fails and can be recovered quickly and predictably:\n\n* **Spread the load** across independent resources, Availability Zones, or Regions so traffic can shift away from an impaired component automatically\u202f[1].  \n* **Provision capacity ahead of time** so the system behaves the same whether a component is healthy or not\u202f[1].  \n* **Make components stateless and replaceable**; most failures then become a simple resource swap\u202f[3].  \n* **Use automation for remediation** \u2013 the moment a failure is detected, automated steps run, giving a lower mean\u2011time\u2011to\u2011recovery and consistent results\u202f[3][8].  \n* **Add event\u2011driven remediation** to handle failures that autoscaling alone cannot address\u202f[3].  \n* **Build isolation and redundancy**, system\u2011wide rollback, health monitoring, diagnostics, and modular design into the system\u202f[5].  \n* **Exercise failover regularly** (including in production) to verify that recovery works within your objectives and to keep procedures current\u202f[2][6].  \n* **Keep the recovery site in sync** with the primary by automating updates and using drift detection; avoid manual, ad\u2011hoc changes that introduce error\u202f[7].  \n* **Limit the number of recovery paths** to those you can trust and test them in realistic conditions\u202f[5].  \n\nBy combining these practices\u2014spreading load, pre\u2011provisioned capacity, automated and stateless design, continuous monitoring, and regular, automated DR rehearsals\u2014you create a workload that can withstand component failures and recover predictably.",
+    "seconds": 10.9
+  },
+  {
+    "id": 13,
+    "type": "answerable",
+    "question": "What is infrastructure as code and why use it?",
+    "pages": [
+      11,
+      263,
+      264,
+      725,
+      729,
+      412,
+      629,
+      264
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "**Infrastructure as code (IaC)** is the practice of describing\u202fthe provisioning and configuration of cloud resources in declarative, version\u2011controlled templates (e.g., AWS CloudFormation or the CDK) rather than creating them manually.\u202fThese code\u2011based definitions become part of the same software development lifecycle as application code\u2014reviewable, testable, and stored in source control\u202f[1][3][6].\n\n**Why use IaC**\n\n* **Repeatability & reproducibility** \u2013 Defining infrastructure in code lets you rebuild environments from scratch reliably, ensuring every change is captured and can be replayed in development, test, and production\u202f[3][4].\n* **Version control & review** \u2013 Templates stored in source control provide a history of every change, enabling peer review and automated testing before deployment\u202f[1][6].\n* **Immutability & consistency** \u2013 Because the only supported change path is a new deployment from code, in\u2011place edits are avoided, reducing drift and making the model enforceable\u202f[4][6].\n* **Reduced human error** \u2013 Automating the build and deployment of infrastructure eliminates manual steps that are error\u2011prone, increasing reproducibility and security\u202f[4][6].\n* **Guardrails & automation** \u2013 IaC enables automated guardrails (e.g., service control policies, rate\u2011limiting, error thresholds) and supports safe experimentation such as canary or blue/green deployments\u202f[1][8].\n\nTogether, these benefits make infrastructure more reliable, auditable, and easier to manage at scale.",
+    "seconds": 20.3
+  },
+  {
+    "id": 14,
+    "type": "answerable",
+    "question": "How should workloads handle changes in demand?",
+    "pages": [
+      709,
+      1039,
+      1041,
+      837,
+      578,
+      706,
+      1038,
+      855
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "Workloads should be built to **anticipate, measure and automatically respond to changes in demand**.  \n\n* Validate the workload against both its current traffic and projected future traffic, not just the launch profile, so it can adapt as demand grows\u202f[1].  \n* Understand the full\u2011cycle demand pattern\u2014including seasonal peaks and other periodic spikes\u2014and focus analysis on the high\u2011value workloads that swing the most\u202f[2].  \n* Forecast external influences (e.g., sales campaigns, product launches) and combine those inputs with historical trends to create a forward\u2011looking demand forecast\u202f[3].  \n* Compare the projected demand to the response\u2011time targets in your SLAs; if demand exceeds what the current supply can meet, mark the workload for scaling, buffering, or throttling\u202f[3].  \n* Implement **buffering or throttling** to smooth short\u2011term spikes so capacity can be sized closer to average demand, and **deploy resources dynamically** (reactive scaling, scheduled or predictive provisioning) to match variable load\u202f[3][7].  \n* Configure minimum and maximum instance counts correctly so scaling works at the boundaries, allowing the workload to acquire resources when needed and release them when demand falls, which reduces cost and maintains performance\u202f[6][8].  \n\nIn short, a workload should be continuously monitored, forecasted, and automatically provisioned\u2014using buffers, throttles, and dynamic scaling\u2014to meet performance targets without persistent over\u2011provisioning while handling demand changes reliably.",
+    "seconds": 12.2
+  },
+  {
+    "id": 15,
+    "type": "answerable",
+    "question": "What is a high risk issue in a Well-Architected review?",
+    "pages": [
+      17,
+      320,
+      552,
+      18,
+      321,
+      397,
+      502,
+      566
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "A high\u2011risk issue (HRI) is an architectural or operational choice that could cause a\u202fsignificant negative impact to the business \u2013 it represents a foundational, \u201cmust\u2011do\u201d best practice that, if not followed, poses a serious threat to the workload or organization\u30101\u3011.",
+    "seconds": 17.5
+  },
+  {
+    "id": 16,
+    "type": "answerable",
+    "question": "How should cost efficiency be balanced against business value?",
+    "pages": [
+      997,
+      938,
+      965,
+      998,
+      1014,
+      939,
+      31,
+      1004
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "Cost efficiency should not be pursued in isolation; it must be weighed against the value the workload delivers to the business.\u202fThe aim is to achieve the best\u202fratio\u202fbetween cost and business value\u2014optimizing cost while still meeting performance, speed, reliability, and other priorities that drive business outcomes.\u202fThis requires explicitly capturing and documenting those priorities, measuring business\u2011outcome metrics relative to cost, and regularly revisiting the trade\u2011offs as needs evolve\u30102\u3011.",
+    "seconds": 11.9
+  },
+  {
+    "id": 17,
+    "type": "out_of_scope",
+    "question": "Who won the 2022 FIFA World Cup?",
+    "pages": [
+      581,
+      491,
+      371,
+      461,
+      484,
+      766,
+      83,
+      67
+    ],
+    "retrieval_hit": null,
+    "answer_ok": true,
+    "answer": "I don't know based on the documents.",
+    "seconds": 5.4
+  },
+  {
+    "id": 18,
+    "type": "out_of_scope",
+    "question": "What is the capital of France?",
+    "pages": [
+      432,
+      83,
+      69,
+      21,
+      1127,
+      910,
+      476,
+      617
+    ],
+    "retrieval_hit": null,
+    "answer_ok": true,
+    "answer": "I don't know based on the documents.",
+    "seconds": 4.4
+  },
+  {
+    "id": 19,
+    "type": "out_of_scope",
+    "question": "How do I bake sourdough bread?",
+    "pages": [
+      713,
+      328,
+      719,
+      325,
+      804,
+      313,
+      244,
+      323
+    ],
+    "retrieval_hit": null,
+    "answer_ok": true,
+    "answer": "I don't know based on the documents.",
+    "seconds": 12.4
+  },
+  {
+    "id": 20,
+    "type": "out_of_scope",
+    "question": "What is the current price of Amazon stock?",
+    "pages": [
+      1130,
+      1011,
+      1026,
+      1129,
+      1029,
+      1049,
+      983,
+      1016
+    ],
+    "retrieval_hit": null,
+    "answer_ok": true,
+    "answer": "I don't know based on the documents.",
+    "seconds": 8.5
+  }
+]

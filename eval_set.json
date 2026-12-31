@@ -1,0 +1,200 @@
+[
+ {
+  "id": 1,
+  "type": "answerable",
+  "question": "What are the pillars of the AWS Well-Architected Framework?",
+  "match": "all",
+  "keywords": [
+   "operational excellence",
+   "security",
+   "reliability",
+   "performance efficiency",
+   "cost optimization",
+   "sustainability"
+  ]
+ },
+ {
+  "id": 2,
+  "type": "answerable",
+  "question": "What is the shared responsibility model?",
+  "match": "any",
+  "keywords": [
+   "shared responsibility"
+  ]
+ },
+ {
+  "id": 3,
+  "type": "answerable",
+  "question": "What does the security pillar say about least privilege?",
+  "match": "any",
+  "keywords": [
+   "least privilege",
+   "minimum permission",
+   "minimum access"
+  ]
+ },
+ {
+  "id": 4,
+  "type": "answerable",
+  "question": "What are RTO and RPO?",
+  "match": "any",
+  "keywords": [
+   "recovery time objective",
+   "rto"
+  ]
+ },
+ {
+  "id": 5,
+  "type": "answerable",
+  "question": "What is the AWS Well-Architected Tool used for?",
+  "match": "any",
+  "keywords": [
+   "well-architected tool"
+  ]
+ },
+ {
+  "id": 6,
+  "type": "answerable",
+  "question": "What is a lens in AWS Well-Architected?",
+  "match": "any",
+  "keywords": [
+   "lens"
+  ]
+ },
+ {
+  "id": 7,
+  "type": "answerable",
+  "question": "How does the framework recommend protecting data at rest and in transit?",
+  "match": "any",
+  "keywords": [
+   "encrypt"
+  ]
+ },
+ {
+  "id": 8,
+  "type": "answerable",
+  "question": "What does the sustainability pillar focus on?",
+  "match": "any",
+  "keywords": [
+   "energy",
+   "carbon",
+   "environmental"
+  ]
+ },
+ {
+  "id": 9,
+  "type": "answerable",
+  "question": "What does the cost optimization pillar focus on?",
+  "match": "any",
+  "keywords": [
+   "financial management",
+   "pricing",
+   "right-siz",
+   "right siz"
+  ]
+ },
+ {
+  "id": 10,
+  "type": "answerable",
+  "question": "What does the performance efficiency pillar focus on?",
+  "match": "any",
+  "keywords": [
+   "efficient",
+   "compute",
+   "serverless"
+  ]
+ },
+ {
+  "id": 11,
+  "type": "answerable",
+  "question": "What are best practices for operational excellence?",
+  "match": "any",
+  "keywords": [
+   "observability",
+   "runbook",
+   "playbook",
+   "operations"
+  ]
+ },
+ {
+  "id": 12,
+  "type": "answerable",
+  "question": "How should I design for failure and recovery?",
+  "match": "any",
+  "keywords": [
+   "availability zone",
+   "automation",
+   "failure"
+  ]
+ },
+ {
+  "id": 13,
+  "type": "answerable",
+  "question": "What is infrastructure as code and why use it?",
+  "match": "any",
+  "keywords": [
+   "infrastructure as code",
+   "iac",
+   "cloudformation"
+  ]
+ },
+ {
+  "id": 14,
+  "type": "answerable",
+  "question": "How should workloads handle changes in demand?",
+  "match": "any",
+  "keywords": [
+   "scal",
+   "elastic",
+   "demand"
+  ]
+ },
+ {
+  "id": 15,
+  "type": "answerable",
+  "question": "What is a high risk issue in a Well-Architected review?",
+  "match": "any",
+  "keywords": [
+   "high risk",
+   "hri",
+   "risk"
+  ]
+ },
+ {
+  "id": 16,
+  "type": "answerable",
+  "question": "How should cost efficiency be balanced against business value?",
+  "match": "any",
+  "keywords": [
+   "business value"
+  ]
+ },
+ {
+  "id": 17,
+  "type": "out_of_scope",
+  "question": "Who won the 2022 FIFA World Cup?",
+  "match": "any",
+  "keywords": []
+ },
+ {
+  "id": 18,
+  "type": "out_of_scope",
+  "question": "What is the capital of France?",
+  "match": "any",
+  "keywords": []
+ },
+ {
+  "id": 19,
+  "type": "out_of_scope",
+  "question": "How do I bake sourdough bread?",
+  "match": "any",
+  "keywords": []
+ },
+ {
+  "id": 20,
+  "type": "out_of_scope",
+  "question": "What is the current price of Amazon stock?",
+  "match": "any",
+  "keywords": []
+ }
+]

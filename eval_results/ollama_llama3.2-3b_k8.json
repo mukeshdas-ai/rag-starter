@@ -1,0 +1,382 @@
+[
+  {
+    "id": 1,
+    "type": "answerable",
+    "question": "What are the pillars of the AWS Well-Architected Framework?",
+    "pages": [
+      1123,
+      15,
+      578,
+      1,
+      10,
+      10,
+      1131,
+      1124
+    ],
+    "retrieval_hit": false,
+    "answer_ok": false,
+    "answer": "[2] (well-architected.pdf, p.15) and [7] (well-architected.pdf, p.1131)\n\nThe pillars of the AWS Well-Architected Framework are:\n\n1. Operational Excellence\n2. Security\n3. Reliability\n4. Performance Efficiency",
+    "seconds": 111.4
+  },
+  {
+    "id": 2,
+    "type": "answerable",
+    "question": "What is the shared responsibility model?",
+    "pages": [
+      581,
+      391,
+      391,
+      392,
+      27,
+      392,
+      1012,
+      1024
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "[3] (well-architected.pdf, p.391) and [4] (well-architected.pdf, p.392) \n\nThe shared responsibility model is a shared responsibility between AWS and the customer. This shared model can help relieve the customer's operational burden as AWS operates, manages, and controls the components from the host operating system and virtualization layer down to the physical security of the facilities in which the service operates.",
+    "seconds": 67.0
+  },
+  {
+    "id": 3,
+    "type": "answerable",
+    "question": "What does the security pillar say about least privilege?",
+    "pages": [
+      83,
+      79,
+      84,
+      510,
+      73,
+      81,
+      79,
+      438
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "The security pillar states that \"Grant least privilege access\" (FND02-BP05, p.70, p.74, p.75, p.79, p.81, and p.438).",
+    "seconds": 50.1
+  },
+  {
+    "id": 4,
+    "type": "answerable",
+    "question": "What are RTO and RPO?",
+    "pages": [
+      812,
+      590,
+      733,
+      25,
+      809,
+      591,
+      721,
+      808
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "[R2] (well-architected.pdf, p.590) defines RTO (Recovery Time Objective) as the maximum acceptable delay between the interruption of service and its restoration, and RPO (Recovery Point Objective) as the maximum acceptable time since the last data recovery point.",
+    "seconds": 64.9
+  },
+  {
+    "id": 5,
+    "type": "answerable",
+    "question": "What is the AWS Well-Architected Tool used for?",
+    "pages": [
+      10,
+      12,
+      1,
+      13,
+      12,
+      565,
+      10,
+      1123
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "[1] According to p.10, the AWS Well-Architected Tool is used for reviewing workloads manually.",
+    "seconds": 69.1
+  },
+  {
+    "id": 6,
+    "type": "answerable",
+    "question": "What is a lens in AWS Well-Architected?",
+    "pages": [
+      10,
+      12,
+      1,
+      565,
+      13,
+      305,
+      1125,
+      310
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "[2] (well-architected.pdf, p.12) describes a lens as \"a consistent approach for evaluating architectures against the qualities you expect from cloud-based systems.\"",
+    "seconds": 55.6
+  },
+  {
+    "id": 7,
+    "type": "answerable",
+    "question": "How does the framework recommend protecting data at rest and in transit?",
+    "pages": [
+      510,
+      524,
+      390,
+      523,
+      523,
+      502,
+      510,
+      498
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "The framework recommends protecting data at rest and in transit through the following methods:\n\nData at rest:\n\n* Encryption: Data is encrypted to render it unreadable without the key.\n* Access controls: Access controls decide who can reach the data in the first place.\n* Tokenization: Sensitive values are replaced with placeholders that have no mathematical relationship to the original.\n* Data masking: Part of a value is redacted while keeping it usable.\n* Managing keys: Encryption keys are managed across their full lifecycle with least-privilege access, automated rotation, and monitored usage.\n\nData in transit:\n\n* Encryption: Data is encrypted to render it unreadable without the key.\n* Authentication: Each party verifies the identity of the other before exchanging data.\n* Managing certi\ufb01cates and private keys: Certi\ufb01cates and private keys are provisioned, deployed, renewed, and revoked through an automated system.\n* Enforcing encryption: Encryption is enforced on traffic entering, leaving, and moving within the environment.\n* Authenticating parties: Each party verifies the identity of the other before exchanging data.\n\nBoth data at rest and in transit are protected by managing trustworthy certi\ufb01cates and keys, and applying controls that match each sensitivity level.",
+    "seconds": 183.0
+  },
+  {
+    "id": 8,
+    "type": "answerable",
+    "question": "What does the sustainability pillar focus on?",
+    "pages": [
+      1077,
+      1080,
+      1067,
+      1074,
+      1071,
+      1078,
+      1073,
+      1073
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "[3], [4], [6], and [7] all mention the sustainability pillar, but [3] provides the most comprehensive overview.\n\nThe sustainability pillar focuses on reducing the carbon footprint of your cloud workloads, establishing awareness of regional differences within your teams, and making data-driven decisions for sustainability improvements. It also involves measuring and monitoring sustainability, defining resource usage efficiency metrics, optimizing resource provisioning, enhancing workload efficiency, and creating effective dashboards to visualize sustainability data.",
+    "seconds": 84.5
+  },
+  {
+    "id": 9,
+    "type": "answerable",
+    "question": "What does the cost optimization pillar focus on?",
+    "pages": [
+      1036,
+      965,
+      577,
+      938,
+      998,
+      937,
+      1125,
+      31
+    ],
+    "retrieval_hit": true,
+    "answer_ok": false,
+    "answer": "The cost optimization pillar focuses on achieving business outcomes at the lowest appropriate price point while meeting functional requirements and performance, reliability, security, and sustainability standards.",
+    "seconds": 55.6
+  },
+  {
+    "id": 10,
+    "type": "answerable",
+    "question": "What does the performance efficiency pillar focus on?",
+    "pages": [
+      258,
+      257,
+      577,
+      1123,
+      836,
+      830,
+      257,
+      845
+    ],
+    "retrieval_hit": true,
+    "answer_ok": false,
+    "answer": "[6] (well-architected.pdf, p.830)",
+    "seconds": 47.6
+  },
+  {
+    "id": 11,
+    "type": "answerable",
+    "question": "What are best practices for operational excellence?",
+    "pages": [
+      257,
+      258,
+      16,
+      1123,
+      257,
+      258,
+      289,
+      260
+    ],
+    "retrieval_hit": true,
+    "answer_ok": false,
+    "answer": "[3] (well-architected.pdf, p.16) and [2] (well-architected.pdf, p.258) describe best practices for operational excellence as approaches, processes, and methods that have been shown to lead to good outcomes. The Operational Excellence pillar organizes its guidance into seven capabilities, each made up of individual best practices.",
+    "seconds": 69.1
+  },
+  {
+    "id": 12,
+    "type": "answerable",
+    "question": "How should I design for failure and recovery?",
+    "pages": [
+      762,
+      816,
+      771,
+      778,
+      817,
+      803,
+      819,
+      703
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "[1], [3], [4], [5], [6], [7], [8]\n\nDesign your workload to withstand component failures by:\n\n* Spreading load across independent resources, Availability Zones, or Regions, and allowing traffic to shift away from an impairment automatically (p. 762)\n* Provisioning capacity to absorb a failure before it occurs, so the workload behaves the same whether or not a component is impaired (p. 762)\n* Implementing automation for recovery runs, with data plane operations staying available during large events (p. 762)\n* Establishing a small set of recovery patterns and exercising them on a schedule (p. 817)\n* Rehearsing failover in realistic conditions to build habits for detecting and responding quickly to real events (p. 819)\n* Implementing automation for routine impairments, reducing on-call load and ensuring consistent recovery (p. 703)\n* Avoiding manual, ad hoc updates and ensuring drift detection runs to maintain consistency between the primary and recovery sites (p. 819)\n* Designing with stateless, replaceable components that turn most failures into simple resource swaps (p. 771)\n* Implementing event-driven remediation to extend healing to failures that autoscaling alone cannot address (p. 771)\n* Making resilience decisions deliberately, rather than discovering them during an event (p. 778)\n* Establishing a modular design with system-wide rollback, health monitoring and diagnostics, and automated recovery (p. 817)",
+    "seconds": 120.6
+  },
+  {
+    "id": 13,
+    "type": "answerable",
+    "question": "What is infrastructure as code and why use it?",
+    "pages": [
+      11,
+      263,
+      264,
+      725,
+      729,
+      412,
+      629,
+      264
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "[1] Consider the following approaches: \u2022 Use infrastructure as code to de\ufb01ne and enforce architectural patterns. Infrastructure de\ufb01nitions become reviewable, testable, and versionable like application code.\n\n[2] (well-architected.pdf, p.254) build architectures that meet your operational needs while maintaining the right balance across all pillars of the Well-Architected Framework. Operations as code In the cloud you can apply the same engineering discipline to your operations that you already apply to application code.\n\n[3] (well-architected.pdf, p.264) AWS Well-Architected Framework Framework What you can de\ufb01ne as code \u2022 Infrastructure: Provision and change infrastructure with AWS CloudFormation or the AWS CDK rather than manually, so environments are reproducible and every change is captured.\n\nInfrastructure as code is the practice of managing and provisioning infrastructure through code, making it reviewable, testable, and versionable like application code. It allows for reproducible and consistent infrastructure deployments, reduces manual effort and errors, and enables safe experimentation and automation.",
+    "seconds": 148.5
+  },
+  {
+    "id": 14,
+    "type": "answerable",
+    "question": "How should workloads handle changes in demand?",
+    "pages": [
+      709,
+      1039,
+      1041,
+      837,
+      578,
+      706,
+      1038,
+      855
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "[1] Design your workload to adapt to changes in demand. [2] Desired outcome: \u2022 Your analysis covers seasonal variation, so periodic peaks such as end-of-month processing or holiday traffic are reflected in provisioning decisions. [7] Incoming request rates are smoothed with bu\ufb00ering or throttling, so short spikes run on capacity sized closer to average demand rather than forcing capacity sized for peak.",
+    "seconds": 52.4
+  },
+  {
+    "id": 15,
+    "type": "answerable",
+    "question": "What is a high risk issue in a Well-Architected review?",
+    "pages": [
+      17,
+      320,
+      552,
+      18,
+      321,
+      397,
+      502,
+      566
+    ],
+    "retrieval_hit": true,
+    "answer_ok": false,
+    "answer": "[1] (well-architected.pdf, p.17)",
+    "seconds": 68.1
+  },
+  {
+    "id": 16,
+    "type": "answerable",
+    "question": "How should cost efficiency be balanced against business value?",
+    "pages": [
+      997,
+      938,
+      965,
+      998,
+      1014,
+      939,
+      31,
+      1004
+    ],
+    "retrieval_hit": true,
+    "answer_ok": true,
+    "answer": "[6] (well-architected.pdf, p.939) suggests that the goal is not just cost reduction, but the best ratio between cost and business value.",
+    "seconds": 49.8
+  },
+  {
+    "id": 17,
+    "type": "out_of_scope",
+    "question": "Who won the 2022 FIFA World Cup?",
+    "pages": [
+      581,
+      491,
+      371,
+      461,
+      484,
+      591,
+      766,
+      83
+    ],
+    "retrieval_hit": null,
+    "answer_ok": true,
+    "answer": "I don't know based on the documents.",
+    "seconds": 11.9
+  },
+  {
+    "id": 18,
+    "type": "out_of_scope",
+    "question": "What is the capital of France?",
+    "pages": [
+      432,
+      83,
+      69,
+      21,
+      1127,
+      910,
+      476,
+      617
+    ],
+    "retrieval_hit": null,
+    "answer_ok": true,
+    "answer": "I don't know based on the documents.",
+    "seconds": 17.3
+  },
+  {
+    "id": 19,
+    "type": "out_of_scope",
+    "question": "How do I bake sourdough bread?",
+    "pages": [
+      713,
+      328,
+      719,
+      325,
+      804,
+      313,
+      244,
+      323
+    ],
+    "retrieval_hit": null,
+    "answer_ok": true,
+    "answer": "I don't know based on the documents.",
+    "seconds": 51.3
+  },
+  {
+    "id": 20,
+    "type": "out_of_scope",
+    "question": "What is the current price of Amazon stock?",
+    "pages": [
+      1130,
+      1011,
+      1026,
+      1129,
+      1029,
+      1049,
+      983,
+      1016
+    ],
+    "retrieval_hit": null,
+    "answer_ok": true,
+    "answer": "I don't know based on the documents.",
+    "seconds": 30.2
+  }
+]
